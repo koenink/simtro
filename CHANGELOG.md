@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.1 · 2026-12-18
+
+- Halaman informasi di `site/` dan workflow `pages.yml` untuk GitHub Pages. Halaman ini tidak memuat bank soal.
+
 ## 2.0.0 · 2026-12-16 (alpha)
 
 Nama game menjadi **SIMTRO** (Simulator Tryout). Pemisahan TKA dan tryout dihapus dari sisi siswa.

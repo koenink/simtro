@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="SIMTRO: Simulator Tryout untuk latihan ujian dengan aturan penilaian yang serupa dengan TKA.">
+<title>SIMTRO · Simulator Tryout</title>
+<style>
+  :root { --bg:#F7F8FC; --card:#FFFFFF; --text:#1B1D2A; --muted:#5B6070; --border:#DDE0EA; --primary:#3A3FCF; --soft:#E8E9FB; --warn:#8A4B00; --warnSoft:#FDEFD6; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg:#12141F; --card:#1C1F2E; --text:#EEF0FA; --muted:#A3A8BC; --border:#2E3245; --primary:#8B8FF5; --soft:#262A40; --warn:#F5C26B; --warnSoft:#3A2E16; }
+  }
+  :root[data-theme="dark"] { --bg:#12141F; --card:#1C1F2E; --text:#EEF0FA; --muted:#A3A8BC; --border:#2E3245; --primary:#8B8FF5; --soft:#262A40; --warn:#F5C26B; --warnSoft:#3A2E16; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 16px 56px; }
+  h1 { font-size: 32px; margin: 8px 0 4px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  p, li { color: var(--text); }
+  .muted { color: var(--muted); }
+  .tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--warnSoft); color: var(--warn); }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; margin: 12px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  .btn { display: inline-block; margin-top: 8px; padding: 12px 18px; border-radius: 10px; background: var(--border); color: var(--muted); font-weight: 700; text-decoration: none; }
+  footer { margin-top: 40px; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <span class="tag">Alpha</span>
+  <h1>SIMTRO</h1>
+  <p class="muted">Simulator Tryout: latihan ujian dengan soal dan aturan penilaian yang dibuat serupa dengan TKA.</p>
+
+  <h2>Apa itu SIMTRO?</h2>
+  <p>Sebuah game latihan. Soal dikerjakan per tahap berisi 5 soal, dan setiap tahap punya waktunya sendiri. Anda bisa menjeda sesi dan melanjutkannya nanti.</p>
+
+  <h2>Cara menilai</h2>
+  <div class="card">
+    <table>
+      <tr><th>Kelas</th><th>Skala skor</th></tr>
+      <tr><td>6 (SD/MI)</td><td>0–100, persentase berbobot kesulitan</td></tr>
+      <tr><td>9 (SMP/MTs)</td><td>0–100, persentase berbobot kesulitan</td></tr>
+      <tr><td>12 (SMA/SMK/MA)</td><td>200–800, dengan kategori Waduh, Okay, atau Good</td></tr>
+    </table>
+  </div>
+  <p class="muted">Skor SIMTRO adalah perkiraan latihan. Ini bukan skor resmi TKA dan tidak bisa dipakai sebagai dasar pendaftaran sekolah.</p>
+
+  <h2>Komposisi soal</h2>
+  <p>Sekitar 60% pilihan ganda, 30% pilihan ganda kompleks, dan 10% benar-salah (kategori).</p>
+
+  <h2>Unduh aplikasi</h2>
+  <div class="card">
+    <p>Aplikasi Android (APK) belum tersedia. Halaman ini akan diperbarui saat versi uji coba siap dibagikan.</p>
+    <span class="btn" aria-disabled="true">Segera hadir</span>
+  </div>
+
+  <footer>
+    SIMTRO adalah proyek latihan independen dan tidak berafiliasi dengan lembaga penyelenggara TKA maupun instansi pemerintah.
+  </footer>
+</main>
+</body>
+</html>
